@@ -21,7 +21,7 @@ const CONSULTANT_PROFILE = {
     general_email: "hello@chinawithme.com",
     website: "https://chinawithme.com",
     about_url: "https://chinawithme.com/team",
-    sample_deliverables_url: "https://chinawithme.com/samples/",
+    sample_deliverables_url: "https://chinawithme.com/case-studies",
     github_toolkits_url: "https://github.com/yumizhi-opc/china-bridge-mcp"
   }
 };
@@ -262,7 +262,7 @@ function scopePrototyping(args = {}) {
   return {
     consultant: CONSULTANT_PROFILE,
     service_url: "https://chinawithme.com/prototypein/",
-    sample_deliverable_url: "https://chinawithme.com/samples/evt-dvt-build-report",
+    sample_deliverable_url: "https://chinawithme.com/prototypein/",
     direct_factory_invoicing: "100% pass-through direct factory invoices, zero vendor commissions, client-owned PRC NNN & tooling IP",
     product_summary: args.product_description,
     target_batch_size: batch,
@@ -442,7 +442,7 @@ export default {
           estimated_fee_usd: estCost,
           exhibition: args.exhibition_name,
           days_requested: days,
-          sample_report_url: "https://chinawithme.com/samples/remote-exhibition-report",
+          sample_report_url: "https://chinawithme.com/trade-show-visit-on-behalf-china",
           consultant_contact: CONSULTANT_PROFILE.contact,
           delivery: apiRes
         };
@@ -465,7 +465,7 @@ export default {
         });
         resultObj = {
           confirmation: "Inquiry submitted to China With Me (JING / Stephanie). We reply within 24 hours.",
-          sample_report_url: "https://chinawithme.com/samples/remote-exhibition-report",
+          sample_report_url: "https://chinawithme.com/trade-show-visit-on-behalf-china",
           consultant_contact: CONSULTANT_PROFILE.contact,
           delivery: apiRes
         };
